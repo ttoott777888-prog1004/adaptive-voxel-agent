@@ -1,0 +1,11 @@
+실행(Windows)
+1) 압축 푼 폴더에서 RUN_WINDOWS.bat 더블클릭
+2) 브라우저에서 http://127.0.0.1:8000 접속
+
+환경변수(선택)
+- CUBEBIO_PORT=8000
+- CUBEBIO_MAX_CUBES=512
+- CUBEBIO_TICK_HZ=10.0
+- CUBEBIO_SEED=1234
+- CUBEBIO_MEMORY=1|0
+- CUBEBIO_ADAPT=1|0

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3dcubebio</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="wrap">
+    <div id="hud">
+      <h1>3dcubebio (v0.2.0)</h1>
+
+      <div class="row">
+        <button id="btnStart">실행</button>
+        <button id="btnStop" class="danger">정지</button>
+        <button id="btnReset">리셋</button>
+        <button id="btnZoomReset">줌 리셋</button>
+      </div>
+
+      <div class="row">
+        <button id="btnAdapt" class="toggle">적응 ON</button>
+        <div class="small" id="status">연결 중...</div>
+      </div>
+
+      <div class="small" id="meta"></div>
+
+      <div class="kv">
+        <div>tick</div><div id="kvTick">-</div>
+        <div>cubes</div><div id="kvCubes">-</div>
+        <div>score</div><div id="kvScore">-</div>
+        <div>trend_ema</div><div id="kvTrend">-</div>
+        <div>best_score</div><div id="kvBest">-</div>
+        <div>dup_prob</div><div id="kvSpawn">-</div>
+        <div>radius</div><div id="kvRadius">-</div>
+        <div>arm</div><div id="kvPull">-</div>
+        <div>reward_ema</div><div id="kvTaper">-</div>
+      </div>
+
+      <div id="log"></div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
